@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel - TMJ Store Achadinhos Poster</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#161823;background:#f7f7fa}
+.wrap{max-width:640px;margin:0 auto;padding:32px 20px}
+.box{background:#fff;border:1px solid #e3e3ea;border-radius:14px;padding:24px;margin-bottom:18px}
+h1{font-size:24px} h2{font-size:18px;margin-top:0}
+.btn{display:inline-block;background:#161823;color:#fff;padding:12px 22px;border-radius:8px;border:0;font-weight:600;cursor:pointer}
+.btn.primary{background:#fe2c55}
+label{display:block;margin:14px 0 6px;font-weight:600}
+input[type=text],select,textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+.check{font-weight:400}
+small{color:#666;line-height:1.5;display:block;margin-top:8px}
+a{color:#161823}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>TMJ Store Achadinhos Poster</h1>
+<div class="box">
+<h2>1. Conecte sua conta do TikTok</h2>
+<p>Ao conectar, você autoriza pelo Login Kit do TikTok a leitura das informações básicas do seu perfil, para mostrarmos qual conta está conectada.</p>
+<button class="btn" type="button">Conectar com o TikTok</button>
+</div>
+<div class="box">
+<h2>2. Envie o vídeo</h2>
+<label>Arquivo de vídeo vertical (MP4)</label>
+<input type="file" accept="vídeo/mp4">
+</div>
+<div class="box">
+<h2>3. Revise antes de publicar</h2>
+<label>Legenda</label>
+<textarea rows="3" placeholder="Escreva a legenda do vídeo"></textarea>
+<label>Quem pode assistir</label>
+<select><option>Público</option><option>Amigos</option><option>Somente eu</option></select>
+<label class="check"><input type="checkbox" checked> Permitir comentários</label>
+<label class="check"><input type="checkbox" checked> Permitir dueto</label>
+<label class="check"><input type="checkbox" checked> Permitir stitch</label>
+<label class="check"><input type="checkbox"> Este vídeo divulga um produto ou serviço (conteúdo comercial)</label>
+<small>Nada é publicado sem você clicar em Publicar. O envio usa a Content Posting API do TikTok, na sua própria conta.</small>
+<p><button class="btn primary" type="button">Publicar no TikTok</button></p>
+</div>
+<p><a href="index.html">Voltar</a> - <a href="privacidade.html">Política de Privacidade</a> - <a href="termos.html">Termos de Serviço</a></p>
+</div>
+</body>
+</html>
